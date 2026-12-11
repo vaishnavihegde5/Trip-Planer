@@ -13,7 +13,12 @@ Trip Planer guides users through travel preferences, assembles itinerary ideas f
 - Vercel API route adapters
 
 ## Architecture and workflow
-React frontend -> API routes or Express backend -> planner and venue data -> itinerary response.
+```text
+┌────────┐ → ┌────────────┐ → ┌────────────┐ → ┌───────────┐
+│ React  │   │ API/Express│   │ Planner +  │   │ Itinerary │
+│ client │   │            │   │ venue data │   │ response  │
+└────────┘   └────────────┘   └────────────┘   └───────────┘
+```
 
 No ML model is present.
 
